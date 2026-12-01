@@ -2,6 +2,9 @@
 
 Generate zod schemas from Kotlin data classes.
 
+> [!TIP]
+> Calling Kotlin from React Native? Check out [RN2KMP](https://rn2kmp.dev/) to call Kotlin functions and render Compose Multiplatform components directly from your React Native app.
+
 ## Install the plugin
 
 Add the following to your `build.gradle.kts`:
